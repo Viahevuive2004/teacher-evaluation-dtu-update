@@ -4,7 +4,7 @@ function initModel(apiKey) {
 	const key = apiKey || "AIzaSyBLKNgAbOdeNg2ffIWVV3SaTZSIQdK4-bM";
 	const genAI = new GoogleGenerativeAI(key);
 	const model = genAI.getGenerativeModel({
-		model: "gemini-1.5-flash",
+		model: "gemini-2.0-flash",
 	});
 	return model;
 }
